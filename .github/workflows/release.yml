@@ -3,6 +3,11 @@ on:
   push:
     tags: ['v*']
   workflow_dispatch:
+    inputs:
+      test_tag:
+        description: 'Optional version to rehearse without publishing (e.g. v0.9.1)'
+        type: string
+        required: false
 
 permissions:
   contents: read
@@ -43,6 +48,8 @@ jobs:
           node-version: '22'
           package-manager-cache: false
       - name: Set application version and prepare rhwp
+        env:
+          TEST_TAG: ${{ inputs.test_tag }}
         run: |
           python tools/ci/version.py
           python tools/ci/prepare.py

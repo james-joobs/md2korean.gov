@@ -1,6 +1,8 @@
 """Test a downloaded ZIP outside the checkout with Korean and spaced paths."""
 
 import json
+import os
+import plistlib
 import subprocess
 import sys
 import tempfile
@@ -21,6 +23,11 @@ with tempfile.TemporaryDirectory(prefix="문서로 테스트 ") as tmp:
         subprocess.run(["ditto", "-x", "-k", archive, root], check=True)
         (app,) = root.glob("*.app")
         subprocess.run(["codesign", "--verify", "--deep", "--strict", app], check=True)
+        if version := os.environ.get("MD2GOV_VERSION"):
+            info = plistlib.loads((app / "Contents/Info.plist").read_bytes())
+            assert (
+                info["CFBundleShortVersionString"] == info["CFBundleVersion"] == version
+            )
         exe = app / "Contents/MacOS/md2gov"
         engine = exe.with_name("rhwp")
     assert engine.is_file()

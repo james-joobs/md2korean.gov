@@ -20,7 +20,7 @@ if __name__ == "__main__":
     release = (
         version(os.environ["GITHUB_REF_NAME"])
         if os.environ.get("GITHUB_REF_TYPE") == "tag"
-        else version("v" + current)
+        else version(os.environ.get("TEST_TAG") or "v" + current)
     )
     for path in [manifest, Path("Cargo.lock")]:
         text = path.read_text(encoding="utf8")

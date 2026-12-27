@@ -2,6 +2,12 @@
 using namespace System.Windows.Automation
 param([string]$Exe, [string]$Source, [string]$Screenshot)
 $ErrorActionPreference = "Stop"
+if ($env:MD2GOV_VERSION) {
+    $info = (Get-Item -LiteralPath $Exe).VersionInfo
+    if ($info.FileVersion -ne $env:MD2GOV_VERSION -or $info.ProductVersion -ne $env:MD2GOV_VERSION) {
+        throw "Wrong Windows version resource: $($info.FileVersion) / $($info.ProductVersion)"
+    }
+}
 Add-Type -AssemblyName UIAutomationClient,UIAutomationTypes,System.Drawing
 Add-Type -TypeDefinition @'
 using System;
@@ -32,7 +38,17 @@ function Wait-Until($Description, [scriptblock]$Test) {
     throw "Timed out waiting for $Description"
 }
 function Invoke-Button($Button) {
-    $Button.GetCurrentPattern([InvokePattern]::Pattern).Invoke()
+    $pattern = $null
+    Write-Host "Activate" $Button.Current.Name ($Button.GetSupportedPatterns().ProgrammaticName -join ",")
+    if ($Button.TryGetCurrentPattern([InvokePattern]::Pattern, [ref]$pattern)) {
+        $pattern.Invoke()
+    } elseif ($Button.TryGetCurrentPattern([ExpandCollapsePattern]::Pattern, [ref]$pattern)) {
+        $pattern.Expand()
+    } elseif ($Button.TryGetCurrentPattern([TogglePattern]::Pattern, [ref]$pattern)) {
+        $pattern.Toggle()
+    } else {
+        throw "No supported button action"
+    }
 }
 $env:WEBVIEW2_USER_DATA_FOLDER = Join-Path $env:TEMP ([guid]::NewGuid().ToString())
 $app = Start-Process -FilePath $Exe -PassThru
@@ -71,7 +87,7 @@ try {
     $image.Dispose()
     Invoke-Button (Find-Control pickUndo)
     $null = Wait-Until "undo" {
-        !(Find-Control pickUndo) -and !(Find-Control mapOpen) -and (Find-Control save).Current.IsEnabled
+        !(Find-Control pickUndo) -and !(Find-Control mapOpen) -and (Find-Label "^업무 보고서$") -and (Find-Control save).Current.IsEnabled
     }
 } catch {
     if ($window) {
