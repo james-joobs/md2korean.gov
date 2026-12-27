@@ -1,6 +1,7 @@
 // Exercise the real packaged WebView2 process on an isolated Windows runner.
 // Only this child process gets a temporary loopback debugging endpoint.
 import { spawn, execFileSync } from "node:child_process";
+import { createServer } from "node:net";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { once } from "node:events";
@@ -11,18 +12,24 @@ import assert from "node:assert/strict";
 const [, , exe, file, screenshot] = process.argv;
 const source = readFileSync(file, "utf8");
 const profile = mkdtempSync(join(tmpdir(), "md2gov-ui-"));
+const server = createServer();
+server.listen(0, "127.0.0.1");
+await once(server, "listening");
+const { port } = server.address();
+server.close();
+await once(server, "close");
 const app = spawn(exe, [], {
   env: {
     ...process.env,
     WEBVIEW2_USER_DATA_FOLDER: profile,
-    WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: "--remote-debugging-port=0 --disable-gpu",
+    WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: `--remote-debugging-port=${port}`,
   },
   stdio: "inherit",
 });
 let socket,
   seq = 0;
 async function waitFor(task, description) {
-  const end = Date.now() + 45000;
+  const end = Date.now() + 22000;
   let last;
   do {
     if (app.exitCode !== null) throw Error("App exited with " + app.exitCode);
@@ -62,7 +69,6 @@ const evaluate = async (expression) =>
   (await rpc("Runtime.evaluate", { expression, returnByValue: true })).result
     .value;
 try {
-  const port = await waitFor(() => readFileSync(join(profile, "EBWebView", "DevToolsActivePort"), "utf8").split(/\s/)[0], "WebView2 port");
   console.log("WebView2 port", port);
   const base = `http://127.0.0.1:${port}`;
   const page = await waitFor(
@@ -137,7 +143,7 @@ try {
     "Windows WebView2 start, input, compare, apply, preview and undo passed",
   );
 } catch (e) {
-  console.log(execFileSync("powershell.exe", ["-NoProfile", "-Command", `Get-Process -Id ${app.pid} | Format-List MainWindowTitle,Responding; Get-CimInstance Win32_Process -Filter "ParentProcessId = ${app.pid}" | ForEach-Object { $_.Name; $_.CommandLine -split " " | Where-Object { $_ -match "^--remote-debugging" } }`],{encoding:"utf8"}));
+  console.log(execFileSync("powershell.exe", ["-NoProfile", "-Command", `Get-Process -Id ${app.pid} | Format-List MainWindowTitle,Responding; Get-CimInstance Win32_Process -Filter "ParentProcessId = ${app.pid}" | ForEach-Object { $_.Name; $_.CommandLine -split " " | Where-Object { $_ -match "debugging|user-data|webview-switches" }; }; Add-Type -AssemblyName UIAutomationClient; $a = [System.Windows.Automation.AutomationElement]::FromHandle((Get-Process -Id ${app.pid}).MainWindowHandle); $a.FindAll([System.Windows.Automation.TreeScope]::Descendants,[System.Windows.Automation.Condition]::TrueCondition) | Select-Object -First 70 | ForEach-Object { $_.Current.AutomationId + " " + $_.Current.Name.Substring(0, [Math]::Min(50, $_.Current.Name.Length)) }`],{encoding:"utf8"}));
   throw e;
 } finally {
   socket?.close();
