@@ -13,12 +13,16 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Check published v0.9.0 ZIP
+      - name: Verify Windows ZIP from the README download link
         shell: pwsh
         run: |
-          $zip = 'md2gov-0.9-windows-x64.zip'
-          Invoke-WebRequest "https://github.com/${{ github.repository }}/releases/download/v0.9.0/$zip" -OutFile $zip
-          if ((Get-FileHash $zip).Hash -ne '2e56c6680f86b0b55f1835971be5b2e51a59c63de188c832ba9ba8def852241d') { throw "ZIP checksum mismatch" }
+          $zip = 'md2gov-windows-x64.zip'
+          $base = "https://github.com/$env:GITHUB_REPOSITORY/releases/latest/download"
+          Invoke-WebRequest "$base/$zip" -OutFile $zip
+          Invoke-WebRequest "$base/SHA256SUMS.txt" -OutFile SHA256SUMS.txt
+          $entry = "$( (Get-FileHash $zip -Algorithm SHA256).Hash )  $zip"
+          if ((Get-Content SHA256SUMS.txt) -notcontains $entry) { throw "ZIP checksum mismatch" }
+          Write-Host "Verified $entry"
           python -X utf8 tools/ci/smoke.py $zip
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
