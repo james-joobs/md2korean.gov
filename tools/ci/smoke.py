@@ -1,12 +1,11 @@
 """Test a downloaded ZIP outside the checkout with Korean and spaced paths."""
 
-from pathlib import Path
 import json
-import os
 import subprocess
 import sys
 import tempfile
 import zipfile
+from pathlib import Path
 
 windows = sys.platform == "win32"
 archive = Path(sys.argv[1]).resolve()
@@ -27,7 +26,7 @@ with tempfile.TemporaryDirectory(prefix="문서로 테스트 ") as tmp:
     assert engine.is_file()
 
     def run(*cmd):
-        p = subprocess.run(cmd, cwd=root, capture_output=True, timeout=90)
+        p = subprocess.run(cmd, check=False, cwd=root, capture_output=True, timeout=90)
         if p.returncode:
             raise RuntimeError(
                 f"{cmd[0].name} {cmd[1]} failed: {p.returncode:#x} {p.stderr.decode('utf8', 'replace')[-1500:]}"
