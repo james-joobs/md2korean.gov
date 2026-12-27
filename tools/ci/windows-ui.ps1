@@ -63,6 +63,12 @@ try {
     $value = $editor.GetCurrentPattern([ValuePattern]::Pattern)
     $value.SetValue($content)
     $null = Wait-Until "recommended original" { Find-Label '^보조사업자 선정 공고,' }
+    $before = $value.Current.Value
+    # UI Automation may expose an additional newline at the end of a multiline edit.
+    if ($before.Replace("`r","").TrimEnd("`n") -cne $content.Replace("`r","").TrimEnd("`n")) {
+        Write-Host "Input" ($content | ConvertTo-Json -Compress) "Read back" ($before | ConvertTo-Json -Compress)
+        throw "Unexpected editor input"
+    }
     Invoke-Button (Find-Control pickCompare)
     $null = Wait-Until "comparison" { Find-Control pickClose }
     Invoke-Button (Find-Label '^보조사업자 선정 공고,')
@@ -70,7 +76,7 @@ try {
     $null = Wait-Until "HWPX preview and save enabled" {
         (Find-Control paper) -and (Find-Control save).Current.IsEnabled
     }
-    if ($value.Current.Value.Replace("`r","") -cne $content.Replace("`r","")) {
+    if ($value.Current.Value -cne $before) {
         throw "Markdown changed on apply"
     }
     $rect = $window.Current.BoundingRectangle

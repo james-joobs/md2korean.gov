@@ -744,6 +744,10 @@ pub fn analyze(md: &str, rule: &Rule, choice: &Choice) -> Review {
     };
     let plan = parts(&src, rule, w, counts, specific.is_some());
     let mut next = src.tail;
+    // Preserve source offsets while using the manuscript's line endings for inserted text.
+    let crlf = md
+        .split_once('\n')
+        .is_some_and(|(line, _)| line.ends_with('\r'));
     let mut positions = BTreeMap::new();
     for p in plan.into_iter().rev() {
         let key = p.key();
@@ -827,14 +831,18 @@ pub fn analyze(md: &str, rule: &Rule, choice: &Choice) -> Review {
         } else {
             format!("## {}\n\n", p.heading)
         };
-        let prefix = if byte == 0 || md[..byte].ends_with("\n\n") {
-            ""
-        } else if md[..byte].ends_with('\n') {
-            "\n"
-        } else {
-            "\n\n"
-        };
-        let text = format!("{prefix}{title}{}\n\n", p.body);
+        let prefix =
+            if byte == 0 || md[..byte].ends_with("\n\n") || md[..byte].ends_with("\r\n\r\n") {
+                ""
+            } else if md[..byte].ends_with('\n') {
+                "\n"
+            } else {
+                "\n\n"
+            };
+        let mut text = format!("{prefix}{title}{}\n\n", p.body);
+        if crlf {
+            text = text.replace('\n', "\r\n");
+        }
         review.items.push(Suggestion {
             heading: p.heading,
             body: p.body,
@@ -869,7 +877,7 @@ mod tests {
     }
     #[test]
     fn evidence_and_tables() {
-        let md = include_str!("../examples/문단추천-원고.md");
+        let md = &include_str!("../examples/문단추천-원고.md").replace("\r\n", "\n");
         let r = check(md, "report");
         assert_eq!(
             (&*r.agency, &*r.job, r.sample),
@@ -891,6 +899,13 @@ mod tests {
         assert!(output.ends_with("붙임: 사업 신청서 1부.\n"));
         assert!(output.contains("## 지원 제외 대상"));
         assert!(check(&output, "report").items.is_empty());
+    }
+    #[test]
+    fn preserve_windows_line_endings() {
+        let lf = include_str!("../examples/문단추천-원고.md").replace("\r\n", "\n");
+        let crlf = lf.replace('\n', "\r\n");
+        let expected = check(&lf, "report").complete(&lf).replace('\n', "\r\n");
+        assert_eq!(check(&crlf, "report").complete(&crlf), expected);
     }
     #[test]
     fn prose_empty_and_unicode() {
