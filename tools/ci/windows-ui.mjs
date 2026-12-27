@@ -1,24 +1,21 @@
 // Exercise the real packaged WebView2 process on an isolated Windows runner.
 // Only this child process gets a temporary loopback debugging endpoint.
-import { spawn } from "node:child_process";
-import { createServer } from "node:net";
+import { spawn, execFileSync } from "node:child_process";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { once } from "node:events";
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { setTimeout as delay } from "node:timers/promises";
 import assert from "node:assert/strict";
 
 const [, , exe, file, screenshot] = process.argv;
 const source = readFileSync(file, "utf8");
-const server = createServer();
-server.listen(0, "127.0.0.1");
-await once(server, "listening");
-const { port } = server.address();
-server.close();
-await once(server, "close");
+const profile = mkdtempSync(join(tmpdir(), "md2gov-ui-"));
 const app = spawn(exe, [], {
   env: {
     ...process.env,
-    WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: `--remote-debugging-port=${port} --remote-debugging-address=127.0.0.1`,
+    WEBVIEW2_USER_DATA_FOLDER: profile,
+    WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS: "--remote-debugging-port=0 --disable-gpu",
   },
   stdio: "inherit",
 });
@@ -33,7 +30,7 @@ async function waitFor(task, description) {
       last = await task();
       if (last) return last;
     } catch (e) {
-      last = String(e);
+      last = String(e) + " " + (e.cause || "");
     }
     await delay(300);
   } while (Date.now() < end);
@@ -65,6 +62,8 @@ const evaluate = async (expression) =>
   (await rpc("Runtime.evaluate", { expression, returnByValue: true })).result
     .value;
 try {
+  const port = await waitFor(() => readFileSync(join(profile, "EBWebView", "DevToolsActivePort"), "utf8").split(/\s/)[0], "WebView2 port");
+  console.log("WebView2 port", port);
   const base = `http://127.0.0.1:${port}`;
   const page = await waitFor(
     async () =>
@@ -137,6 +136,9 @@ try {
   console.log(
     "Windows WebView2 start, input, compare, apply, preview and undo passed",
   );
+} catch (e) {
+  console.log(execFileSync("powershell.exe", ["-NoProfile", "-Command", `Get-Process -Id ${app.pid} | Format-List MainWindowTitle,Responding; Get-CimInstance Win32_Process -Filter "ParentProcessId = ${app.pid}" | ForEach-Object { $_.Name; $_.CommandLine -split " " | Where-Object { $_ -match "^--remote-debugging" } }`],{encoding:"utf8"}));
+  throw e;
 } finally {
   socket?.close();
   if (app.exitCode === null) app.kill();
