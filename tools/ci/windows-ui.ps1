@@ -76,7 +76,10 @@ try {
     $null = Wait-Until "HWPX preview and save enabled" {
         (Find-Control paper) -and (Find-Control save).Current.IsEnabled
     }
-    if ($value.Current.Value -cne $before) {
+    # A modal dialog detaches the background controls from the accessibility tree.
+    $after = (Find-Control source).GetCurrentPattern([ValuePattern]::Pattern).Current.Value
+    if ($after -cne $before) {
+        Write-Host "Before" ($before | ConvertTo-Json -Compress) "After" ($after | ConvertTo-Json -Compress)
         throw "Markdown changed on apply"
     }
     $rect = $window.Current.BoundingRectangle
