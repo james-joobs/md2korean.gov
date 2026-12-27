@@ -2,7 +2,9 @@
 
 UTF-8 Markdown으로 편집 가능한 HWPX를 만들고 HWPX·HWP에서 Markdown을 추출하는 Rust 데스크톱 앱입니다. 문서 편집, 규칙 적용, 조판 미리보기와 내보내기는 로컬에서 처리합니다. 계정, AI 모델, 토큰, 로컬 HTTP 서버가 필요 없습니다. 온라인 수집기는 앱과 분리되어 있습니다.
 
-## 문서로 0.9.0 다운로드
+## [최신 버전 다운로드](https://github.com/james-joobs/md2korean.gov/releases/latest)
+
+### 문서로 0.9.0 바로 받기
 
 | 운영체제 | 내려받기 | 압축을 푼 뒤 실행할 파일 |
 |---|---|---|
@@ -98,8 +100,12 @@ md2gov extract 교육초안.hwpx 교육초안-복원.md
 ## 바로 사용하기
 
 - **macOS Apple Silicon**용 앱을 응용 프로그램 폴더로 옮겨 실행하세요. 이 앱은 로컬 서명만 되어 있으며 Apple 공증을 받지 않았습니다. Intel Mac용 빌드는 제공하지 않습니다.
-- **Windows x64**에서는 압축을 푼 폴더에서 `md2gov.exe`를 실행하세요. [WebView2 Runtime](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution)과 [Visual C++ x64 재배포 패키지](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)가 필요합니다. 이 두 시스템 런타임은 ZIP에 포함되지 않습니다. 폐쇄망에서는 기관이 허용한 오프라인 설치본을 준비하세요. Windows는 교차 빌드와 DLL 의존성만 확인했습니다.
+- **Windows x64**에서는 압축을 푼 폴더에서 `md2gov.exe`를 실행하세요. [WebView2 Runtime](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution)과 [Visual C++ x64 재배포 패키지](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)가 필요합니다. 이 두 시스템 런타임은 ZIP에 포함되지 않습니다. 폐쇄망에서는 기관이 허용한 오프라인 설치본을 준비하세요.
 - 두 패키지는 [rhwp v0.8.6](https://github.com/edwardkim/rhwp/releases/tag/v0.8.6)을 포함합니다. 앱이 실행 파일과 같은 폴더에서 rhwp를 우선 찾고 개발 환경에서는 PATH도 확인합니다.
+
+[Windows 실행 화면](examples/windows-preview.png) · [v0.9.0 배포본 테스트 기록](https://github.com/james-joobs/md2korean.gov/actions/runs/52049673914)
+
+Windows Server 2025 x64에서 공개 ZIP을 풀어 일반 보고서와 원본 공고문의 MD → HWPX → MD 변환을 확인했습니다. 편집기에서는 [예시 원고](examples/본문추천-원고.md)로 추천 서식 비교, 7칸 자동 입력, 원고 유지, 조판 미리보기, 되돌리기를 확인했습니다.
 
 ### 공고문·보도자료·기관 양식·법정서식
 
@@ -195,7 +201,24 @@ MD2GOV_BENCH=1 cargo test --release editor_timing -- --ignored --nocapture
 cargo clippy --release --all-targets -- -D warnings
 ```
 
-통합 테스트에는 rhwp 0.8.6이 필요합니다. macOS 패키징은 `tools/package-macos.sh`를 실행합니다. rhwp 라이선스 파일 경로는 `RHWP_LICENSE`로 지정할 수 있습니다. Windows에서 소스 빌드 후 실행할 경우 `rhwp.exe`를 실행 파일 옆에 둡니다. 콘솔 출력이 필요한 Windows CLI는 `cargo build --release --locked --no-default-features`로 빌드하세요.
+통합 테스트에는 rhwp 0.8.6이 필요합니다. macOS 패키징은 Python 3.11 이상이 설치된 환경에서 `tools/package-macos.sh`를 실행합니다. rhwp 라이선스 파일 경로는 `RHWP_LICENSE`로 지정할 수 있습니다. Windows에서 소스 빌드 후 실행할 경우 `rhwp.exe`를 실행 파일 옆에 둡니다. 콘솔 출력이 필요한 Windows CLI는 `cargo build --release --locked --no-default-features`로 빌드하세요.
+
+### GitHub Actions로 배포하기
+
+배포할 커밋에서 새 버전 태그를 만들어 푸시합니다. 아래 예시의 버전은 배포할 때마다 올려 주세요.
+
+```sh
+git tag v0.9.1
+git push origin v0.9.1
+```
+
+[Desktop release](https://github.com/james-joobs/md2korean.gov/actions/workflows/release.yml)는 `v주.부.패치` 형식의 태그에서 버전을 가져옵니다. 각 숫자는 0~65535 범위의 정수로 앞에 0을 붙이지 않습니다. 빌드용 복사본에서만 Cargo 패키지와 Windows 파일 정보, macOS 앱 정보 및 ZIP 이름을 맞춥니다. 소스의 버전 번호를 미리 수정할 필요가 없습니다.
+
+1. Windows x64(MSVC)와 macOS Apple Silicon에서 각각 rhwp 0.8.6의 SHA-256을 확인하고 빌드합니다.
+2. 원본 서식 317종을 포함한 Rust 테스트와 편집기 및 수집 도구 테스트를 실행합니다. 압축을 푼 앱으로 한글과 공백이 있는 경로에서 문서 변환을 확인합니다. Windows에서는 실제 편집기 창도 조작해 원고 입력부터 서식 적용과 되돌리기까지 검사합니다.
+3. 두 운영체제의 테스트가 통과하면 ZIP 두 개를 다시 검사하고 `SHA256SUMS.txt`와 함께 GitHub Releases에 게시합니다. 기존 릴리스를 덮어쓰지 않습니다.
+
+게시 없이 확인하려면 GitHub Actions의 **Desktop release → Run workflow**에서 브랜치를 선택합니다. 선택 입력란 `test_tag`에 `v0.9.1`처럼 입력하면 실제 태그를 만들지 않고 버전 반영까지 검증합니다. 비워 두면 Cargo.toml의 버전으로 빌드합니다. 실행 결과의 **Artifacts**에서 두 ZIP과 Windows 미리보기 화면을 받을 수 있습니다.
 
 ## 인터넷 연결 수집 PC
 
@@ -241,4 +264,4 @@ python3 tools/source_pack.py
 - `resume.sh`에 `moel`, `fsc`, `mof`, `mcst`, `mss`, `biz`도 지정할 수 있습니다. `all`은 모든 수집기를 한 번씩 순차 실행합니다. `PAGES`와 `FILES`로 목록 페이지 범위와 원본 수집 작업량을 조절합니다. 목록이 비면 `collect.py --resume`과 `bizinfo.py --resume`으로 추가 색인합니다. `boards.py --refresh`는 목록을 재방문하고 아직 확인하지 않은 상세 페이지를 수집합니다.
 - `harvest.py`는 공개 HWP·HWPX를 최대 32 MB까지 받아 rhwp 검사·분석을 통과한 것만 `data/originals`에 보관합니다. 정상 파일은 SHA-256으로 중복을 제거합니다. `archive` 테이블에서 실패와 보류를 별도로 추적합니다.
 - `layouts.py`는 법정서식 후보와 해시를 지정한 공고문·기관 양식만 묶습니다. 원문이 달라진 공고는 `tools/notices.py`에서 문단과 표의 위치를 다시 확인해야 합니다. 규칙을 바꿀 때는 `CACHE`의 버전도 올려 재검증하세요. 원본 패키지와 입력란 정의는 빌드 시 포함됩니다. 수집 원본 전체 및 조사 DB는 앱에서 사용하지 않습니다.
-- `snapshot.py`는 고정 시점 DB와 보고서, 기관별 CSV 및 원본 대조표를 생성합니다. 이후 앱에 반영하려면 테스트를 통과한 버전으로 다시 빌드합니다. Windows 패키징은 rhwp, WebView2Loader, libunwind와 라이선스가 있는 런타임 폴더를 `python3 tools/package-windows.py --runtime 폴더 --exe 실행파일`로 지정합니다.
+- `snapshot.py`는 고정 시점 DB와 보고서, 기관별 CSV 및 원본 대조표를 생성합니다. 이후 앱에 반영하려면 테스트를 통과한 버전으로 다시 빌드합니다. Windows MSVC 패키징은 `RHWP_BIN`을 `rhwp.exe`와 `LICENSE`가 있는 폴더로 설정하고 Python 3.11 이상으로 `python tools/package-windows.py`를 실행합니다. GNU/LLVM 교차 빌드의 경우 rhwp, WebView2Loader, libunwind와 라이선스가 있는 런타임 폴더를 `python3 tools/package-windows.py --runtime 폴더 --exe 실행파일`로 지정합니다.
