@@ -1,0 +1,25 @@
+#pragma code_page(65001)
+1 ICON "app.ico"
+1 VERSIONINFO
+FILEVERSION 0,9,0,0
+PRODUCTVERSION 0,9,0,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "041204b0"
+    BEGIN
+      VALUE "FileDescription", "문서로 공문서 편집기"
+      VALUE "FileVersion", "0.9.0"
+      VALUE "InternalName", "md2gov"
+      VALUE "OriginalFilename", "md2gov.exe"
+      VALUE "ProductName", "문서로"
+      VALUE "ProductVersion", "0.9.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x412, 1200
+  END
+END

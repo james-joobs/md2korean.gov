@@ -1,0 +1,512 @@
+[
+  {
+    "id": "draft-461169486b7e",
+    "agency": "중소벤처기업부",
+    "name": "공모·모집 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 14,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "지원내용",
+      "제출서류",
+      "신청방법",
+      "문의처",
+      "사업개요",
+      "사업목적",
+      "신청기간",
+      "신청자격"
+    ]
+  },
+  {
+    "id": "draft-63b15734b855",
+    "agency": "중소벤처기업부",
+    "name": "지원사업 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 12,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "지원대상",
+      "문의처",
+      "신청자격",
+      "지원내용",
+      "신청방법",
+      "사업개요",
+      "사업목적",
+      "유의사항"
+    ]
+  },
+  {
+    "id": "draft-49b87b0e625c",
+    "agency": "중소벤처기업부",
+    "name": "사업공고 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 12,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "문의처",
+      "제출서류",
+      "유의사항",
+      "신청기간",
+      "지원대상"
+    ]
+  },
+  {
+    "id": "draft-34a09f67ce31",
+    "agency": "중소벤처기업부",
+    "name": "입법·행정예고 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 14,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "주요내용",
+      "개정이유",
+      "의견제출"
+    ]
+  },
+  {
+    "id": "draft-225e8b0f3e8d",
+    "agency": "중소벤처기업부",
+    "name": "포상 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 15,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "제출서류",
+      "신청기간",
+      "문의처",
+      "신청자격",
+      "신청방법",
+      "추천대상",
+      "유의사항"
+    ]
+  },
+  {
+    "id": "draft-53aa94c70a00",
+    "agency": "중소벤처기업부",
+    "name": "전형 결과·면접 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 14,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "합격자",
+      "유의사항",
+      "면접시험",
+      "제출서류"
+    ]
+  },
+  {
+    "id": "draft-4a9ecd989229",
+    "agency": "중소벤처기업부",
+    "name": "채용 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 15,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "유의사항",
+      "채용분야",
+      "응시자격",
+      "원서접수",
+      "시험방법",
+      "합격자",
+      "면접시험",
+      "접수기간"
+    ]
+  },
+  {
+    "id": "draft-7d065a61f3ca",
+    "agency": "해양수산부",
+    "name": "공모·모집 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 12,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "제출서류",
+      "지원대상",
+      "신청자격",
+      "유의사항",
+      "문의처",
+      "신청기간",
+      "신청방법",
+      "지원내용"
+    ]
+  },
+  {
+    "id": "draft-541a1be93298",
+    "agency": "해양수산부",
+    "name": "지원사업 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 13,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "제출서류",
+      "신청자격",
+      "지원대상",
+      "신청방법",
+      "사업목적",
+      "문의사항",
+      "주요내용",
+      "접수기간"
+    ]
+  },
+  {
+    "id": "draft-670c54a0b9a8",
+    "agency": "문화체육관광부",
+    "name": "공모·모집 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 13,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "제출서류",
+      "사업내용",
+      "유의사항"
+    ]
+  },
+  {
+    "id": "draft-0c32cc3deb8f",
+    "agency": "문화체육관광부",
+    "name": "전형 결과·면접 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 14,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "합격자",
+      "제출서류",
+      "유의사항"
+    ]
+  },
+  {
+    "id": "draft-8cfcdceaa8bb",
+    "agency": "문화체육관광부",
+    "name": "채용 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 11,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "합격자",
+      "응시자격",
+      "원서접수",
+      "제출서류",
+      "채용분야",
+      "유의사항",
+      "면접시험",
+      "접수기간"
+    ]
+  },
+  {
+    "id": "draft-823525928782",
+    "agency": "문화체육관광부",
+    "name": "입찰 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 12,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "접수기간",
+      "접수방법",
+      "제출서류",
+      "신청기간"
+    ]
+  },
+  {
+    "id": "draft-b327b76283c2",
+    "agency": "고용노동부",
+    "name": "공모·모집 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 14,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "제출서류",
+      "유의사항"
+    ]
+  },
+  {
+    "id": "draft-72e53abaf96d",
+    "agency": "고용노동부",
+    "name": "채용 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 12,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "합격자",
+      "제출서류",
+      "접수기간",
+      "접수방법"
+    ]
+  },
+  {
+    "id": "draft-1330503787f4",
+    "agency": "고용노동부",
+    "name": "전형 결과·면접 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 15,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "합격자",
+      "제출서류",
+      "유의사항"
+    ]
+  },
+  {
+    "id": "draft-9a7779263110",
+    "agency": "고용노동부",
+    "name": "포상 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 13,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "추천대상",
+      "접수기간"
+    ]
+  },
+  {
+    "id": "draft-809418ce016b",
+    "agency": "행정안전부",
+    "name": "채용 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 12,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "제출서류",
+      "응시자격",
+      "유의사항",
+      "면접시험",
+      "합격자",
+      "원서접수",
+      "시험일정",
+      "접수기간"
+    ]
+  },
+  {
+    "id": "draft-e7e3f6ea0618",
+    "agency": "산업통상부",
+    "name": "공모·모집 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 14,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "지원대상",
+      "신청방법",
+      "제출서류",
+      "사업내용",
+      "신청기간",
+      "신청자격",
+      "문의처"
+    ]
+  },
+  {
+    "id": "draft-e01a0cf42746",
+    "agency": "산업통상부",
+    "name": "지원사업 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 13,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "문의처",
+      "사업목적",
+      "지원대상",
+      "사업개요",
+      "신청방법",
+      "사업내용",
+      "주요내용",
+      "신청기간"
+    ]
+  },
+  {
+    "id": "draft-2356b7b5190e",
+    "agency": "과학기술정보통신부",
+    "name": "공모·모집 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 11,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "유의사항",
+      "제출서류",
+      "신청자격",
+      "문의처",
+      "사업목적",
+      "지원대상",
+      "지원내용",
+      "주요내용"
+    ]
+  },
+  {
+    "id": "draft-65fccb344ee4",
+    "agency": "과학기술정보통신부",
+    "name": "지원사업 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 12,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "신청자격",
+      "사업목적",
+      "지원대상",
+      "제출서류",
+      "문의처",
+      "유의사항",
+      "사업개요",
+      "지원내용"
+    ]
+  },
+  {
+    "id": "draft-66bc88aa3e9b",
+    "agency": "농림축산식품부",
+    "name": "지원사업 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 13,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "제출서류",
+      "사업개요"
+    ]
+  },
+  {
+    "id": "draft-0ab058b4e7ea",
+    "agency": "보건복지부",
+    "name": "공모·모집 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 14,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "유의사항",
+      "주요내용"
+    ]
+  },
+  {
+    "id": "draft-fd0431a272bf",
+    "agency": "보건복지부",
+    "name": "지원사업 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 15,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "지원내용",
+      "지원대상",
+      "제출서류"
+    ]
+  },
+  {
+    "id": "draft-906ba73e4eec",
+    "agency": "기후에너지환경부",
+    "name": "지원사업 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 13,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "문의처",
+      "유의사항",
+      "제출서류",
+      "신청자격"
+    ]
+  },
+  {
+    "id": "draft-a316c31c540d",
+    "agency": "기후에너지환경부",
+    "name": "공모·모집 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 14,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "사업개요",
+      "사업내용",
+      "지원대상",
+      "지원내용",
+      "신청자격"
+    ]
+  },
+  {
+    "id": "draft-b9ef8e315656",
+    "agency": "지식재산처",
+    "name": "법정서식 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 11,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "제출서류",
+      "유의사항"
+    ]
+  },
+  {
+    "id": "draft-e074645b0e86",
+    "agency": "방위사업청",
+    "name": "공모·모집 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 11,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "신청방법",
+      "지원대상",
+      "제출서류"
+    ]
+  },
+  {
+    "id": "draft-f5cdf2dba7eb",
+    "agency": "방송미디어통신위원회",
+    "name": "지원사업 (검토용)",
+    "number": "decimal",
+    "bullet": "○",
+    "body": 11,
+    "title": 19,
+    "color": "#24384D",
+    "sections": [
+      "지원대상",
+      "제출서류"
+    ]
+  }
+]

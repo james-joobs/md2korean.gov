@@ -1,0 +1,3688 @@
+[
+  {
+    "agency": "중소벤처기업부",
+    "total": 3107,
+    "kinds": [
+      {
+        "kind": "공모·모집",
+        "count": 1126,
+        "files": 65,
+        "with_tables": 65,
+        "median_pt": 14,
+        "labels": {
+          "지원내용": 42,
+          "제출서류": 41,
+          "신청방법": 39,
+          "문의처": 38,
+          "사업개요": 37,
+          "사업목적": 37,
+          "신청기간": 36,
+          "신청자격": 35
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 449,
+        "files": 53,
+        "with_tables": 53,
+        "median_pt": 12,
+        "labels": {
+          "지원대상": 47,
+          "문의처": 41,
+          "신청자격": 40,
+          "지원내용": 40,
+          "신청방법": 40,
+          "사업개요": 34,
+          "사업목적": 33,
+          "유의사항": 27
+        }
+      },
+      {
+        "kind": "사업공고",
+        "count": 360,
+        "files": 54,
+        "with_tables": 54,
+        "median_pt": 12.0,
+        "labels": {
+          "문의처": 31,
+          "제출서류": 31,
+          "유의사항": 28,
+          "신청기간": 27,
+          "지원대상": 27,
+          "지원내용": 26,
+          "신청방법": 23,
+          "사업목적": 21
+        }
+      },
+      {
+        "kind": "입법·행정예고",
+        "count": 359,
+        "files": 18,
+        "with_tables": 14,
+        "median_pt": 14.0,
+        "labels": {
+          "주요내용": 15,
+          "개정이유": 10,
+          "의견제출": 10,
+          "신청방법": 4,
+          "제출서류": 3,
+          "신청기간": 2,
+          "추천대상": 2,
+          "사업개요": 2
+        }
+      },
+      {
+        "kind": "공지사항",
+        "count": 158,
+        "files": 27,
+        "with_tables": 26,
+        "median_pt": 13,
+        "labels": {
+          "유의사항": 8,
+          "의견제출": 4,
+          "문의처": 4,
+          "접수기간": 2,
+          "추천대상": 2,
+          "추천방법": 2,
+          "주요내용": 1,
+          "원서접수": 1
+        }
+      },
+      {
+        "kind": "포상",
+        "count": 146,
+        "files": 36,
+        "with_tables": 36,
+        "median_pt": 15.0,
+        "labels": {
+          "제출서류": 35,
+          "신청기간": 30,
+          "문의처": 28,
+          "신청자격": 23,
+          "신청방법": 23,
+          "추천대상": 22,
+          "유의사항": 18,
+          "주요내용": 10
+        }
+      },
+      {
+        "kind": "법정서식",
+        "count": 138,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 10,
+        "labels": {
+          "의견제출": 1
+        }
+      },
+      {
+        "kind": "전형 결과·면접",
+        "count": 116,
+        "files": 5,
+        "with_tables": 5,
+        "median_pt": 14,
+        "labels": {
+          "합격자": 5,
+          "유의사항": 5,
+          "면접시험": 3,
+          "제출서류": 3,
+          "시험방법": 2,
+          "문의사항": 2,
+          "채용분야": 1
+        }
+      },
+      {
+        "kind": "훈령·예규·고시·공고",
+        "count": 83,
+        "files": 22,
+        "with_tables": 14,
+        "median_pt": 14.0,
+        "labels": {
+          "지원대상": 3,
+          "사업내용": 3,
+          "의견제출": 2,
+          "사업개요": 2,
+          "사업목적": 2,
+          "지원내용": 2,
+          "주요내용": 2,
+          "추천대상": 1
+        }
+      },
+      {
+        "kind": "채용",
+        "count": 59,
+        "files": 6,
+        "with_tables": 6,
+        "median_pt": 15.0,
+        "labels": {
+          "유의사항": 6,
+          "채용분야": 4,
+          "응시자격": 4,
+          "원서접수": 4,
+          "시험방법": 4,
+          "합격자": 4,
+          "면접시험": 4,
+          "접수기간": 4
+        }
+      },
+      {
+        "kind": "채용정보",
+        "count": 58,
+        "files": 17,
+        "with_tables": 16,
+        "median_pt": 11,
+        "labels": {
+          "주요내용": 7,
+          "제출서류": 7,
+          "유의사항": 5,
+          "접수기간": 3,
+          "접수방법": 3
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 28,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 15,
+        "labels": {
+          "주요내용": 1,
+          "지원내용": 1
+        }
+      },
+      {
+        "kind": "규정·고시",
+        "count": 13,
+        "files": 9,
+        "with_tables": 4,
+        "median_pt": 14,
+        "labels": {
+          "의견제출": 1
+        }
+      },
+      {
+        "kind": "입찰",
+        "count": 6,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 4,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "공고 안내",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "간담회",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "해양수산부",
+    "total": 2623,
+    "kinds": [
+      {
+        "kind": "공지사항",
+        "count": 1429,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "공모·모집",
+        "count": 448,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 12,
+        "labels": {
+          "제출서류": 6,
+          "지원대상": 6,
+          "신청자격": 5,
+          "유의사항": 5,
+          "문의처": 5,
+          "신청기간": 5,
+          "신청방법": 5,
+          "지원내용": 4
+        }
+      },
+      {
+        "kind": "규정·고시",
+        "count": 358,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "법정서식",
+        "count": 100,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "사업목적": 2,
+          "사업내용": 1,
+          "사업개요": 1
+        }
+      },
+      {
+        "kind": "포상",
+        "count": 92,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "지원사업",
+        "count": 89,
+        "files": 6,
+        "with_tables": 6,
+        "median_pt": 13.0,
+        "labels": {
+          "제출서류": 5,
+          "신청자격": 4,
+          "지원대상": 3,
+          "신청방법": 3,
+          "사업목적": 3,
+          "문의사항": 3,
+          "주요내용": 3,
+          "접수기간": 3
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 46,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {
+          "지원대상": 1
+        }
+      },
+      {
+        "kind": "입찰",
+        "count": 32,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "전형 결과·면접",
+        "count": 13,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "채용",
+        "count": 6,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "입법·행정예고",
+        "count": 5,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "보도참고",
+        "count": 3,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "계획 발표",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "문화체육관광부",
+    "total": 1762,
+    "kinds": [
+      {
+        "kind": "공지사항",
+        "count": 520,
+        "files": 37,
+        "with_tables": 34,
+        "median_pt": 12,
+        "labels": {
+          "제출서류": 8,
+          "신청방법": 8,
+          "유의사항": 6,
+          "의견제출": 5,
+          "신청기간": 5,
+          "접수기간": 4,
+          "지원대상": 4,
+          "문의처": 4
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 352,
+        "files": 58,
+        "with_tables": 55,
+        "median_pt": 13,
+        "labels": {
+          "제출서류": 37,
+          "사업내용": 31,
+          "유의사항": 29,
+          "접수기간": 22,
+          "주요내용": 19,
+          "신청자격": 18,
+          "문의처": 15,
+          "사업목적": 14
+        }
+      },
+      {
+        "kind": "법정서식",
+        "count": 266,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "제출서류": 3,
+          "유의사항": 2,
+          "사업개요": 2
+        }
+      },
+      {
+        "kind": "전형 결과·면접",
+        "count": 239,
+        "files": 32,
+        "with_tables": 32,
+        "median_pt": 13.5,
+        "labels": {
+          "합격자": 32,
+          "제출서류": 24,
+          "유의사항": 23,
+          "면접시험": 15,
+          "채용분야": 13,
+          "원서접수": 7,
+          "문의사항": 4,
+          "문의처": 3
+        }
+      },
+      {
+        "kind": "포상",
+        "count": 149,
+        "files": 38,
+        "with_tables": 38,
+        "median_pt": 12.0,
+        "labels": {
+          "의견제출": 14,
+          "추천대상": 12,
+          "제출서류": 12,
+          "유의사항": 12,
+          "접수기간": 5,
+          "추천방법": 4,
+          "접수방법": 4,
+          "주요내용": 3
+        }
+      },
+      {
+        "kind": "채용",
+        "count": 144,
+        "files": 34,
+        "with_tables": 32,
+        "median_pt": 11.0,
+        "labels": {
+          "합격자": 30,
+          "응시자격": 29,
+          "원서접수": 29,
+          "제출서류": 28,
+          "채용분야": 28,
+          "유의사항": 28,
+          "면접시험": 28,
+          "접수기간": 28
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 35,
+        "files": 56,
+        "with_tables": 55,
+        "median_pt": 12.0,
+        "labels": {
+          "신청기간": 24,
+          "지원대상": 21,
+          "제출서류": 20,
+          "유의사항": 17,
+          "신청자격": 14,
+          "접수기간": 13,
+          "문의처": 12,
+          "사업목적": 9
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 32,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "입찰",
+        "count": 18,
+        "files": 18,
+        "with_tables": 15,
+        "median_pt": 12.0,
+        "labels": {
+          "접수기간": 15,
+          "접수방법": 15,
+          "제출서류": 15,
+          "신청기간": 13,
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "입법·행정예고",
+        "count": 4,
+        "files": 8,
+        "with_tables": 6,
+        "median_pt": 14.0,
+        "labels": {
+          "주요내용": 6,
+          "제출서류": 2,
+          "의견제출": 2,
+          "지원대상": 2,
+          "개정이유": 1
+        }
+      },
+      {
+        "kind": "채용정보",
+        "count": 2,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 13,
+        "labels": {
+          "합격자": 2,
+          "제출서류": 2,
+          "접수기간": 2,
+          "접수방법": 2,
+          "주요내용": 1,
+          "채용분야": 1,
+          "채용인원": 1,
+          "근무조건": 1
+        }
+      },
+      {
+        "kind": "규정·고시",
+        "count": 1,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 13.5,
+        "labels": {
+          "개정이유": 1,
+          "주요내용": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "고용노동부",
+    "total": 1270,
+    "kinds": [
+      {
+        "kind": "공지사항",
+        "count": 372,
+        "files": 48,
+        "with_tables": 46,
+        "median_pt": 15.0,
+        "labels": {
+          "제출서류": 9,
+          "유의사항": 6,
+          "주요내용": 6,
+          "신청기간": 5,
+          "합격자": 5,
+          "신청방법": 4,
+          "문의처": 4,
+          "의견제출": 2
+        }
+      },
+      {
+        "kind": "법정서식",
+        "count": 294,
+        "files": 8,
+        "with_tables": 8,
+        "median_pt": 8.5,
+        "labels": {
+          "제출서류": 2
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 181,
+        "files": 48,
+        "with_tables": 48,
+        "median_pt": 13.5,
+        "labels": {
+          "제출서류": 32,
+          "유의사항": 24,
+          "지원대상": 21,
+          "지원내용": 20,
+          "신청방법": 20,
+          "사업개요": 18,
+          "문의처": 17,
+          "사업내용": 16
+        }
+      },
+      {
+        "kind": "입찰",
+        "count": 101,
+        "files": 29,
+        "with_tables": 28,
+        "median_pt": 14,
+        "labels": {
+          "제출서류": 17,
+          "사업개요": 10,
+          "사업내용": 8,
+          "유의사항": 6,
+          "문의처": 6,
+          "사업목적": 5,
+          "신청자격": 4,
+          "신청방법": 4
+        }
+      },
+      {
+        "kind": "채용",
+        "count": 74,
+        "files": 11,
+        "with_tables": 11,
+        "median_pt": 12,
+        "labels": {
+          "합격자": 9,
+          "제출서류": 7,
+          "접수기간": 6,
+          "접수방법": 6,
+          "지원대상": 5,
+          "유의사항": 5,
+          "채용분야": 4,
+          "응시자격": 4
+        }
+      },
+      {
+        "kind": "전형 결과·면접",
+        "count": 60,
+        "files": 16,
+        "with_tables": 16,
+        "median_pt": 15.0,
+        "labels": {
+          "합격자": 15,
+          "제출서류": 11,
+          "유의사항": 9,
+          "시험일정": 2,
+          "원서접수": 2,
+          "채용분야": 2,
+          "지원대상": 2,
+          "신청기간": 1
+        }
+      },
+      {
+        "kind": "포상",
+        "count": 58,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 13,
+        "labels": {
+          "추천대상": 4,
+          "접수기간": 4,
+          "접수방법": 3,
+          "제출서류": 3,
+          "유의사항": 3,
+          "채용인원": 2,
+          "문의처": 2,
+          "추천방법": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 56,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {}
+      },
+      {
+        "kind": "지원사업",
+        "count": 35,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 15,
+        "labels": {
+          "사업내용": 2,
+          "사업개요": 1,
+          "신청자격": 1,
+          "신청기간": 1,
+          "신청방법": 1,
+          "제출서류": 1,
+          "유의사항": 1,
+          "문의처": 1
+        }
+      },
+      {
+        "kind": "입법·행정예고",
+        "count": 18,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.5,
+        "labels": {
+          "개정이유": 2,
+          "주요내용": 2,
+          "의견제출": 2
+        }
+      },
+      {
+        "kind": "보도참고",
+        "count": 9,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "규정·고시",
+        "count": 5,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "간담회",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "계획 발표",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "보도설명",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "금융위원회",
+    "total": 1102,
+    "kinds": [
+      {
+        "kind": "고시·공고",
+        "count": 730,
+        "files": 87,
+        "with_tables": 59,
+        "median_pt": 14,
+        "labels": {
+          "유의사항": 15,
+          "의견제출": 8,
+          "제출서류": 4,
+          "신청기간": 3,
+          "원서접수": 2,
+          "접수기간": 2,
+          "신청자격": 2,
+          "신청방법": 2
+        }
+      },
+      {
+        "kind": "규정·고시",
+        "count": 196,
+        "files": 58,
+        "with_tables": 33,
+        "median_pt": 14.0,
+        "labels": {
+          "주요내용": 28,
+          "개정이유": 7,
+          "유의사항": 6,
+          "지원대상": 2,
+          "의견제출": 1
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 65,
+        "files": 6,
+        "with_tables": 6,
+        "median_pt": 14.0,
+        "labels": {
+          "신청방법": 2,
+          "제출서류": 2,
+          "지원대상": 2,
+          "신청기간": 1,
+          "유의사항": 1,
+          "문의처": 1,
+          "사업목적": 1,
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "법정서식",
+        "count": 60,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 9,
+        "labels": {}
+      },
+      {
+        "kind": "보도자료",
+        "count": 20,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "보도참고",
+        "count": 10,
+        "files": 4,
+        "with_tables": 4,
+        "median_pt": 14.0,
+        "labels": {}
+      },
+      {
+        "kind": "전형 결과·면접",
+        "count": 5,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "포상",
+        "count": 5,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "채용",
+        "count": 3,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 3,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "지원사업",
+        "count": 2,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 17.5,
+        "labels": {
+          "유의사항": 1,
+          "지원대상": 1,
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "간담회",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "계획 발표",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "입법·행정예고",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "행정안전부",
+    "total": 1069,
+    "kinds": [
+      {
+        "kind": "알립니다",
+        "count": 381,
+        "files": 34,
+        "with_tables": 34,
+        "median_pt": 15.0,
+        "labels": {
+          "제출서류": 8,
+          "문의처": 5,
+          "주요내용": 4,
+          "신청방법": 4,
+          "유의사항": 3,
+          "신청기간": 3,
+          "사업개요": 2,
+          "신청자격": 2
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 162,
+        "files": 46,
+        "with_tables": 46,
+        "median_pt": 13.0,
+        "labels": {
+          "유의사항": 26,
+          "신청자격": 19,
+          "제출서류": 18,
+          "신청방법": 17,
+          "지원대상": 17,
+          "사업개요": 16,
+          "문의처": 16,
+          "사업목적": 14
+        }
+      },
+      {
+        "kind": "법정서식",
+        "count": 121,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "제출서류": 3
+        }
+      },
+      {
+        "kind": "채용",
+        "count": 110,
+        "files": 21,
+        "with_tables": 21,
+        "median_pt": 12,
+        "labels": {
+          "제출서류": 20,
+          "응시자격": 19,
+          "유의사항": 18,
+          "면접시험": 14,
+          "합격자": 14,
+          "원서접수": 13,
+          "시험일정": 12,
+          "접수기간": 12
+        }
+      },
+      {
+        "kind": "포상",
+        "count": 91,
+        "files": 12,
+        "with_tables": 12,
+        "median_pt": 15.0,
+        "labels": {
+          "의견제출": 6,
+          "유의사항": 4,
+          "문의사항": 4,
+          "제출서류": 3,
+          "추천대상": 3,
+          "접수기간": 1,
+          "추천방법": 1,
+          "사업내용": 1
+        }
+      },
+      {
+        "kind": "전형 결과·면접",
+        "count": 77,
+        "files": 21,
+        "with_tables": 19,
+        "median_pt": 12,
+        "labels": {
+          "합격자": 13,
+          "채용분야": 10,
+          "제출서류": 9,
+          "유의사항": 9,
+          "면접시험": 6,
+          "시험일정": 5
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 59,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "입찰",
+        "count": 53,
+        "files": 5,
+        "with_tables": 5,
+        "median_pt": 15,
+        "labels": {}
+      },
+      {
+        "kind": "입법·행정예고",
+        "count": 10,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {
+          "개정이유": 2,
+          "지원내용": 2,
+          "주요내용": 2,
+          "지원대상": 1,
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "계획 발표",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "규정·고시",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "산업통상부",
+    "total": 522,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 264,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {}
+      },
+      {
+        "kind": "공모·모집",
+        "count": 160,
+        "files": 5,
+        "with_tables": 5,
+        "median_pt": 14,
+        "labels": {
+          "지원대상": 4,
+          "신청방법": 4,
+          "제출서류": 4,
+          "사업내용": 3,
+          "신청기간": 3,
+          "신청자격": 3,
+          "문의처": 3,
+          "사업목적": 2
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 65,
+        "files": 6,
+        "with_tables": 6,
+        "median_pt": 13.0,
+        "labels": {
+          "문의처": 6,
+          "사업목적": 5,
+          "지원대상": 5,
+          "사업개요": 4,
+          "신청방법": 4,
+          "사업내용": 3,
+          "주요내용": 3,
+          "신청기간": 3
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 22,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {
+          "주요내용": 3
+        }
+      },
+      {
+        "kind": "포상",
+        "count": 7,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "보도참고",
+        "count": 4,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "과학기술정보통신부",
+    "total": 458,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 276,
+        "files": 8,
+        "with_tables": 8,
+        "median_pt": 9.0,
+        "labels": {
+          "주요내용": 3,
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 74,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {
+          "주요내용": 2,
+          "지원대상": 1
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 57,
+        "files": 12,
+        "with_tables": 12,
+        "median_pt": 11.0,
+        "labels": {
+          "유의사항": 11,
+          "제출서류": 10,
+          "신청자격": 8,
+          "문의처": 8,
+          "사업목적": 7,
+          "지원대상": 6,
+          "지원내용": 6,
+          "주요내용": 6
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 30,
+        "files": 6,
+        "with_tables": 6,
+        "median_pt": 12.0,
+        "labels": {
+          "신청자격": 5,
+          "사업목적": 5,
+          "지원대상": 5,
+          "제출서류": 4,
+          "문의처": 4,
+          "유의사항": 3,
+          "사업개요": 3,
+          "지원내용": 3
+        }
+      },
+      {
+        "kind": "간담회",
+        "count": 6,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "포상",
+        "count": 6,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {
+          "추천대상": 1,
+          "접수기간": 1,
+          "접수방법": 1,
+          "유의사항": 1,
+          "제출서류": 1,
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "계획 발표",
+        "count": 4,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "보도설명",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 15,
+        "labels": {}
+      },
+      {
+        "kind": "보도참고",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "농림축산식품부",
+    "total": 386,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 257,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "제출서류": 2,
+          "유의사항": 2
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 72,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "공모·모집",
+        "count": 39,
+        "files": 6,
+        "with_tables": 6,
+        "median_pt": 12.0,
+        "labels": {
+          "사업개요": 2,
+          "사업목적": 2,
+          "접수기간": 2,
+          "지원대상": 2,
+          "지원내용": 2,
+          "제출서류": 2,
+          "신청자격": 2,
+          "신청방법": 2
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 14,
+        "files": 9,
+        "with_tables": 9,
+        "median_pt": 13,
+        "labels": {
+          "제출서류": 9,
+          "사업개요": 5,
+          "사업목적": 4,
+          "지원대상": 4,
+          "지원내용": 4,
+          "신청방법": 4,
+          "사업내용": 4,
+          "시험방법": 3
+        }
+      },
+      {
+        "kind": "계획 발표",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "보도참고",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "국토교통부",
+    "total": 384,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 295,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "유의사항": 2,
+          "신청기간": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 53,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {
+          "유의사항": 1,
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "보도참고",
+        "count": 10,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "공모·모집",
+        "count": 8,
+        "files": 12,
+        "with_tables": 12,
+        "median_pt": 12.0,
+        "labels": {
+          "제출서류": 4,
+          "유의사항": 4,
+          "사업개요": 4,
+          "지원내용": 3,
+          "주요내용": 3,
+          "사업내용": 3,
+          "문의처": 3,
+          "접수기간": 2
+        }
+      },
+      {
+        "kind": "보도설명",
+        "count": 6,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "계획 발표",
+        "count": 5,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 5,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "지원사업",
+        "count": 2,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 13.0,
+        "labels": {
+          "사업개요": 1,
+          "지원내용": 1,
+          "신청기간": 1,
+          "신청자격": 1,
+          "신청방법": 1,
+          "접수기간": 1,
+          "제출서류": 1,
+          "신청절차": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "보건복지부",
+    "total": 350,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 241,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 9,
+        "labels": {
+          "유의사항": 3,
+          "제출서류": 2
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 82,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 12,
+        "files": 8,
+        "with_tables": 8,
+        "median_pt": 14.0,
+        "labels": {
+          "유의사항": 5,
+          "주요내용": 4,
+          "제출서류": 3,
+          "신청방법": 3,
+          "신청기간": 3,
+          "사업내용": 3,
+          "시험방법": 1,
+          "사업목적": 1
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 11,
+        "files": 5,
+        "with_tables": 5,
+        "median_pt": 15,
+        "labels": {
+          "지원내용": 3,
+          "지원대상": 3,
+          "제출서류": 3,
+          "주요내용": 2,
+          "접수방법": 1,
+          "신청방법": 1,
+          "문의처": 1
+        }
+      },
+      {
+        "kind": "조사 결과",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "계획 발표",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "포상",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 12,
+        "labels": {
+          "지원대상": 1,
+          "제출서류": 1,
+          "유의사항": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "기후에너지환경부",
+    "total": 349,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 277,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "제출서류": 2,
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 26,
+        "files": 10,
+        "with_tables": 10,
+        "median_pt": 13.0,
+        "labels": {
+          "문의처": 6,
+          "유의사항": 6,
+          "제출서류": 6,
+          "신청자격": 5,
+          "사업개요": 4,
+          "지원내용": 4,
+          "사업목적": 4,
+          "신청기간": 4
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 20,
+        "files": 5,
+        "with_tables": 5,
+        "median_pt": 14,
+        "labels": {
+          "사업개요": 3,
+          "사업내용": 3,
+          "지원대상": 3,
+          "지원내용": 3,
+          "신청자격": 3,
+          "주요내용": 2,
+          "사업목적": 2,
+          "신청방법": 2
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 20,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {
+          "주요내용": 1,
+          "지원대상": 1
+        }
+      },
+      {
+        "kind": "보도참고",
+        "count": 3,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "보도설명",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "계획 발표",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "국가보훈부",
+    "total": 301,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 293,
+        "files": 8,
+        "with_tables": 8,
+        "median_pt": 8.0,
+        "labels": {
+          "제출서류": 8,
+          "유의사항": 3
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 8,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {
+          "사업개요": 1,
+          "사업내용": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "법무부",
+    "total": 296,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 275,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 12,
+        "labels": {
+          "신청기간": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 21,
+        "files": 3,
+        "with_tables": 2,
+        "median_pt": 14,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "교육부",
+    "total": 270,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 245,
+        "files": 8,
+        "with_tables": 8,
+        "median_pt": 8.0,
+        "labels": {
+          "제출서류": 3
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 14,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {
+          "지원대상": 2,
+          "주요내용": 2
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 7,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 11,
+        "labels": {
+          "지원대상": 3,
+          "채용분야": 2,
+          "지원내용": 2,
+          "신청자격": 2,
+          "제출서류": 2,
+          "신청기간": 1,
+          "신청방법": 1,
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "계획 발표",
+        "count": 2,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 20.5,
+        "labels": {
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "성평등가족부",
+    "total": 263,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 256,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "제출서류": 4,
+          "유의사항": 2,
+          "지원대상": 1,
+          "신청자격": 1
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 4,
+        "files": 4,
+        "with_tables": 4,
+        "median_pt": 11.0,
+        "labels": {
+          "제출서류": 2,
+          "지원대상": 2,
+          "유의사항": 1,
+          "사업개요": 1,
+          "신청방법": 1,
+          "사업내용": 1,
+          "접수방법": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 3,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {
+          "주요내용": 2
+        }
+      }
+    ]
+  },
+  {
+    "agency": "국방부",
+    "total": 251,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 229,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 10,
+        "labels": {}
+      },
+      {
+        "kind": "보도자료",
+        "count": 16,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 16.0,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 4,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "간담회",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "지원사업",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "산림청",
+    "total": 217,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 150,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 61,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {}
+      },
+      {
+        "kind": "공모·모집",
+        "count": 3,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 13.5,
+        "labels": {
+          "사업개요": 1,
+          "주요내용": 1,
+          "지원대상": 1,
+          "제출서류": 1,
+          "지원내용": 1,
+          "신청절차": 1,
+          "접수방법": 1,
+          "신청기간": 1
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 3,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 15,
+        "labels": {
+          "제출서류": 3,
+          "지원대상": 2,
+          "지원내용": 2,
+          "신청방법": 2,
+          "신청기간": 2,
+          "신청자격": 2,
+          "문의처": 2,
+          "사업개요": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "지식재산처",
+    "total": 205,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 150,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 10,
+        "labels": {
+          "제출서류": 5,
+          "유의사항": 5
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 25,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 15.0,
+        "labels": {
+          "지원대상": 2,
+          "사업목적": 2,
+          "지원내용": 2,
+          "신청방법": 2,
+          "신청기간": 2,
+          "제출서류": 2,
+          "문의처": 2,
+          "접수기간": 1
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 22,
+        "files": 4,
+        "with_tables": 4,
+        "median_pt": 10.5,
+        "labels": {
+          "지원대상": 2,
+          "사업개요": 1,
+          "지원내용": 1,
+          "신청절차": 1,
+          "유의사항": 1,
+          "접수기간": 1,
+          "신청방법": 1,
+          "제출서류": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 7,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "포상",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 15,
+        "labels": {
+          "신청기간": 1,
+          "신청방법": 1,
+          "추천대상": 1,
+          "주요내용": 1,
+          "문의처": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "식품의약품안전처",
+    "total": 189,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 142,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "제출서류": 1,
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "보도참고",
+        "count": 36,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "보도자료",
+        "count": 10,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "지원사업",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 11,
+        "labels": {
+          "제출서류": 1,
+          "유의사항": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "소방청",
+    "total": 169,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 149,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "제출서류": 2
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 13,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.5,
+        "labels": {
+          "채용분야": 1
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 3,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 15.0,
+        "labels": {
+          "지원내용": 2,
+          "지원대상": 2,
+          "신청방법": 2,
+          "제출서류": 2,
+          "접수기간": 1,
+          "문의처": 1,
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 2,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 15,
+        "labels": {
+          "지원내용": 1,
+          "지원대상": 1,
+          "접수기간": 1,
+          "신청방법": 1,
+          "제출서류": 1,
+          "문의처": 1
+        }
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "원자력안전위원회",
+    "total": 166,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 150,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {}
+      },
+      {
+        "kind": "보도자료",
+        "count": 10,
+        "files": 4,
+        "with_tables": 4,
+        "median_pt": 13.5,
+        "labels": {
+          "사업개요": 2,
+          "주요내용": 2,
+          "근무조건": 2,
+          "접수방법": 2,
+          "신청방법": 2,
+          "접수기간": 2,
+          "문의처": 2,
+          "유의사항": 2
+        }
+      },
+      {
+        "kind": "보도참고",
+        "count": 3,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "국가유산청",
+    "total": 162,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 149,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 10,
+        "labels": {
+          "제출서류": 2,
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 13,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "재정경제부",
+    "total": 156,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 150,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 10,
+        "labels": {
+          "사업개요": 1,
+          "주요내용": 1,
+          "제출서류": 1,
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 3,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 2,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "보도참고",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {
+          "주요내용": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "질병관리청",
+    "total": 154,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 122,
+        "files": 5,
+        "with_tables": 5,
+        "median_pt": 10,
+        "labels": {
+          "유의사항": 2,
+          "제출서류": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 26,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {
+          "주요내용": 1,
+          "사업목적": 1
+        }
+      },
+      {
+        "kind": "보도참고",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "브리핑",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "보도설명",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "경찰청",
+    "total": 151,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 143,
+        "files": 8,
+        "with_tables": 8,
+        "median_pt": 10.5,
+        "labels": {
+          "제출서류": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 8,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "해양경찰청",
+    "total": 151,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 135,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 10,
+        "labels": {
+          "제출서류": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 15,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.5,
+        "labels": {
+          "합격자": 1,
+          "면접시험": 1
+        }
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "중대범죄수사청",
+    "total": 150,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 150,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 11,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "중앙선거관리위원회",
+    "total": 146,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 146,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 10,
+        "labels": {
+          "신청기간": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "병무청",
+    "total": 143,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 138,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "유의사항": 3,
+          "신청자격": 1,
+          "제출서류": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 3,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 15,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 2,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 15,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "인사혁신처",
+    "total": 137,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 124,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {}
+      },
+      {
+        "kind": "보도자료",
+        "count": 13,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "대법원",
+    "total": 132,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 132,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 12,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "헌법재판소",
+    "total": 118,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 118,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 9,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "통일부",
+    "total": 111,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 98,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 9,
+        "labels": {
+          "유의사항": 2,
+          "제출서류": 2,
+          "지원대상": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 12,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {
+          "신청기간": 1,
+          "신청방법": 1
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {
+          "사업목적": 1,
+          "사업내용": 1,
+          "지원대상": 1,
+          "신청기간": 1,
+          "신청방법": 1,
+          "제출서류": 1,
+          "접수방법": 1,
+          "유의사항": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "방위사업청",
+    "total": 105,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 74,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {}
+      },
+      {
+        "kind": "공모·모집",
+        "count": 18,
+        "files": 13,
+        "with_tables": 13,
+        "median_pt": 11,
+        "labels": {
+          "신청방법": 7,
+          "지원대상": 7,
+          "제출서류": 7,
+          "유의사항": 6,
+          "신청자격": 6,
+          "신청기간": 5,
+          "사업개요": 5,
+          "문의처": 5
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 11,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {
+          "지원내용": 1
+        }
+      },
+      {
+        "kind": "계획 발표",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "지원사업",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 10,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "외교부",
+    "total": 100,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 47,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "법정서식",
+        "count": 44,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "유의사항": 3,
+          "제출서류": 2
+        }
+      },
+      {
+        "kind": "회의 결과",
+        "count": 8,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "간담회",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "국무조정실",
+    "total": 91,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 41,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 10,
+        "labels": {
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 34,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 8,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "간담회",
+        "count": 4,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "보도참고",
+        "count": 3,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "계획 발표",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "농촌진흥청",
+    "total": 82,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 41,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {}
+      },
+      {
+        "kind": "법정서식",
+        "count": 37,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 10,
+        "labels": {
+          "제출서류": 2,
+          "유의사항": 2
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 2,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {
+          "신청자격": 1,
+          "제출서류": 1,
+          "신청기간": 1,
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "간담회",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "공모·모집",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 13,
+        "labels": {
+          "지원대상": 1,
+          "주요내용": 1,
+          "제출서류": 1,
+          "신청자격": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "재외동포청",
+    "total": 81,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 77,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 9,
+        "labels": {
+          "제출서류": 4,
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "계획 발표",
+        "count": 2,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "보도자료",
+        "count": 2,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 15,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "국민권익위원회",
+    "total": 80,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 55,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {}
+      },
+      {
+        "kind": "보도자료",
+        "count": 24,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 15.0,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "공정거래위원회",
+    "total": 78,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 47,
+        "files": 8,
+        "with_tables": 8,
+        "median_pt": 8.0,
+        "labels": {
+          "제출서류": 3,
+          "사업내용": 2,
+          "유의사항": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 27,
+        "files": 4,
+        "with_tables": 4,
+        "median_pt": 12.5,
+        "labels": {
+          "주요내용": 3,
+          "의견제출": 1,
+          "신청기간": 1,
+          "사업내용": 1
+        }
+      },
+      {
+        "kind": "조사 결과",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "보도설명",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "기상청",
+    "total": 75,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 66,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "제출서류": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 8,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {}
+      },
+      {
+        "kind": "지원사업",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "방송미디어통신위원회",
+    "total": 70,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 56,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 10,
+        "labels": {
+          "제출서류": 4,
+          "사업개요": 2,
+          "의견제출": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 10,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 3,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 11,
+        "labels": {
+          "제출서류": 1,
+          "지원대상": 1
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 1,
+        "files": 5,
+        "with_tables": 5,
+        "median_pt": 11,
+        "labels": {
+          "지원대상": 3,
+          "제출서류": 3,
+          "유의사항": 1,
+          "신청방법": 1,
+          "접수기간": 1,
+          "접수방법": 1,
+          "문의처": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "조달청",
+    "total": 64,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 31,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.5,
+        "labels": {}
+      },
+      {
+        "kind": "법정서식",
+        "count": 29,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 10,
+        "labels": {
+          "제출서류": 1
+        }
+      },
+      {
+        "kind": "지원사업",
+        "count": 3,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 12.5,
+        "labels": {
+          "신청기간": 1,
+          "신청방법": 1,
+          "접수기간": 1,
+          "유의사항": 1,
+          "신청절차": 1,
+          "의견제출": 1
+        }
+      },
+      {
+        "kind": "공모·모집",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 15,
+        "labels": {
+          "지원대상": 1,
+          "신청자격": 1,
+          "신청기간": 1,
+          "신청방법": 1,
+          "문의처": 1,
+          "제출서류": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "산업통상자원부",
+    "total": 51,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 38,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "보도참고",
+        "count": 7,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "보도설명",
+        "count": 3,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 2,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "감사원",
+    "total": 50,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 44,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 10,
+        "labels": {}
+      },
+      {
+        "kind": "보도자료",
+        "count": 5,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "계획 발표",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "기획예산처",
+    "total": 40,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 36,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 9,
+        "labels": {
+          "신청절차": 3,
+          "제출서류": 1,
+          "주요내용": 1,
+          "사업내용": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 3,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {}
+      },
+      {
+        "kind": "계획 발표",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {
+          "주요내용": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "국가데이터처",
+    "total": 39,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 25,
+        "files": 8,
+        "with_tables": 8,
+        "median_pt": 8.5,
+        "labels": {
+          "제출서류": 2
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 10,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 10,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 4,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "우주항공청",
+    "total": 37,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 33,
+        "files": 7,
+        "with_tables": 7,
+        "median_pt": 8,
+        "labels": {
+          "제출서류": 1
+        }
+      },
+      {
+        "kind": "보도자료",
+        "count": 4,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "기획재정부",
+    "total": 34,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 21,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 9,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {
+          "지원내용": 1
+        }
+      },
+      {
+        "kind": "간담회",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "계획 발표",
+        "count": 2,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 22.5,
+        "labels": {
+          "주요내용": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "환경부",
+    "total": 34,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 28,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.5,
+        "labels": {
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "보도설명",
+        "count": 4,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "보도참고",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 11,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "통계청",
+    "total": 26,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 20,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 13,
+        "labels": {
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "조사 결과",
+        "count": 6,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 13,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "국가정보원",
+    "total": 25,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 25,
+        "files": 4,
+        "with_tables": 4,
+        "median_pt": 8.0,
+        "labels": {
+          "제출서류": 2
+        }
+      }
+    ]
+  },
+  {
+    "agency": "개인정보보호위원회",
+    "total": 21,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 12,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "보도참고",
+        "count": 3,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "공모·모집",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "지원사업",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "관세청",
+    "total": 17,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 14,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 15,
+        "labels": {}
+      },
+      {
+        "kind": "공고 안내",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {
+          "신청기간": 1,
+          "제출서류": 1
+        }
+      },
+      {
+        "kind": "보도설명",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "지원사업",
+        "count": 1,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 13,
+        "labels": {
+          "주요내용": 1,
+          "지원대상": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "새만금개발청",
+    "total": 15,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 15,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 15.0,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "국세청",
+    "total": 13,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 11,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {
+          "주요내용": 2
+        }
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "지원사업",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 13,
+        "labels": {
+          "신청방법": 1,
+          "신청기간": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "방송통신위원회",
+    "total": 13,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 12,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.5,
+        "labels": {}
+      },
+      {
+        "kind": "조사 결과",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "법제처",
+    "total": 12,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 11,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {}
+      },
+      {
+        "kind": "보도설명",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 15,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "문화재청",
+    "total": 10,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 10,
+        "files": 3,
+        "with_tables": 3,
+        "median_pt": 14,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "특허청",
+    "total": 9,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 9,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "행정중심복합도시건설청",
+    "total": 8,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 8,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "여성가족부",
+    "total": 7,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 5,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "계획 발표",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {}
+      },
+      {
+        "kind": "회의 결과",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {
+          "주요내용": 1
+        }
+      }
+    ]
+  },
+  {
+    "agency": "국민통합위원회",
+    "total": 6,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 3,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.0,
+        "labels": {
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "회의 결과",
+        "count": 2,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      },
+      {
+        "kind": "계획 발표",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "국회",
+    "total": 5,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 5,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "대통령경호처",
+    "total": 4,
+    "kinds": [
+      {
+        "kind": "법정서식",
+        "count": 4,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "탄소중립녹색성장위원회",
+    "total": 4,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 4,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 13.5,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "저출산고령사회위원회",
+    "total": 3,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 2,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 15,
+        "labels": {
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "계획 발표",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 14,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "경제사회노동위원회",
+    "total": 2,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 1,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.5,
+        "labels": {
+          "주요내용": 1
+        }
+      },
+      {
+        "kind": "보도참고",
+        "count": 1,
+        "files": 0,
+        "with_tables": 0,
+        "median_pt": null,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "국가보훈처",
+    "total": 2,
+    "kinds": [
+      {
+        "kind": "보도자료",
+        "count": 2,
+        "files": 2,
+        "with_tables": 2,
+        "median_pt": 14.5,
+        "labels": {}
+      }
+    ]
+  },
+  {
+    "agency": "인구전략위원회",
+    "total": 1,
+    "kinds": [
+      {
+        "kind": "회의 결과",
+        "count": 1,
+        "files": 1,
+        "with_tables": 1,
+        "median_pt": 15,
+        "labels": {
+          "주요내용": 1,
+          "사업개요": 1,
+          "사업내용": 1,
+          "지원내용": 1,
+          "지원대상": 1
+        }
+      }
+    ]
+  }
+]

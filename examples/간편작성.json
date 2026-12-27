@@ -1,0 +1,15 @@
+{
+  "job": "education",
+  "topic": 0,
+  "target": 0,
+  "mode": 2,
+  "date": "2027-03-15",
+  "time": "14:00",
+  "place": "본관 3층 대회의실",
+  "owner": "예시기관 교육담당",
+  "costs": [
+    {"name":"강사료","price":"1200000","quantity":"1"},
+    {"name":"교재비","price":"10000","quantity":"30"}
+  ],
+  "blocks": ["purpose","overview","detail","budget","follow"]
+}
