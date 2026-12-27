@@ -46,8 +46,11 @@ with tempfile.TemporaryDirectory(prefix="문서로 테스트 ") as tmp:
     if windows:
         subprocess.run(
             [
-                "node",
-                Path(__file__).with_name("windows-ui.mjs").resolve(),
+                "pwsh",
+                "-NoProfile",
+                "-STA",
+                "-File",
+                Path(__file__).with_name("windows-ui.ps1").resolve(),
                 exe,
                 source,
                 Path("windows-preview.png").resolve(),
