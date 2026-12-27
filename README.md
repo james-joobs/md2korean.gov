@@ -2,7 +2,20 @@
 
 UTF-8 Markdown으로 편집 가능한 HWPX를 만들고 HWPX·HWP에서 Markdown을 추출하는 Rust 데스크톱 앱입니다. 문서 편집, 규칙 적용, 조판 미리보기와 내보내기는 로컬에서 처리합니다. 계정, AI 모델, 토큰, 로컬 HTTP 서버가 필요 없습니다. 온라인 수집기는 앱과 분리되어 있습니다.
 
-**0.9 시범판**은 원본 기반 317종과 기존 20종을 합쳐 337종을 제공합니다. [서식 미리보기](dist/서식갤러리-0.3/index.html)와 [수집한 원본 찾기](data/원본찾기.html)를 오프라인에서 열 수 있습니다. [기관별·연도별 조사 현황](catalog/CENSUS.md)과 [서식별 출처 및 SHA-256](catalog/templates.csv)에서 기준일과 실제 수량을 확인할 수 있습니다. 전 부처의 5년치 공개 문서에 대한 조사는 진행 중입니다. [영상과 도로공사 자료 조사](catalog/ROAD.md)와 [초기 조사](catalog/REPORT.md)는 이전 버전의 기록입니다.
+## 문서로 0.9.0 다운로드
+
+| 운영체제 | 내려받기 | 압축을 푼 뒤 실행할 파일 |
+|---|---|---|
+| Windows x64 | [**Windows용 ZIP 다운로드**](https://github.com/james-joobs/md2korean.gov/releases/download/v0.9.0/md2gov-0.9-windows-x64.zip) | `md2gov.exe` |
+| macOS Apple Silicon (M 시리즈) | [**macOS용 ZIP 다운로드**](https://github.com/james-joobs/md2korean.gov/releases/download/v0.9.0/md2gov-0.9-mac-arm64.zip) | `문서로 0.9.app` |
+
+[릴리즈 노트](https://github.com/james-joobs/md2korean.gov/releases/tag/v0.9.0) · [SHA-256 체크섬](https://github.com/james-joobs/md2korean.gov/releases/download/v0.9.0/SHA256SUMS.txt) · [실행 환경과 주의사항](#바로-사용하기)
+
+Windows에서는 ZIP 전체를 풀고 같은 폴더에 있는 DLL과 `rhwp.exe`를 그대로 두세요. macOS용 앱은 로컬 서명만 되어 있어 처음 실행할 때 보안 경고가 나타날 수 있습니다.
+
+## 내장 서식
+
+**0.9 시범판**은 원본 기반 317종과 기존 20종을 합쳐 337종을 제공합니다. 앱의 **서식 갤러리**에서 기관별로 미리 볼 수 있습니다. [기관별·연도별 조사 현황](catalog/CENSUS.md)과 [서식별 출처 및 SHA-256](catalog/templates.csv)에서 기준일과 실제 수량을 확인할 수 있습니다. 전 부처의 5년치 공개 문서에 대한 조사는 진행 중입니다. [영상과 도로공사 자료 조사](catalog/ROAD.md)와 [초기 조사](catalog/REPORT.md)는 이전 버전의 기록입니다.
 
 [원본 양식 317종 전수 평가](catalog/FORM-EVALUATION.md) · [양식별 결과 CSV](catalog/form-evaluation.csv)
 
@@ -64,7 +77,7 @@ md2gov convert mss-support 보완원고.md 보완원고.hwpx
 
 간편 작성은 내장한 [업무별 문구](catalog/workflows.json)와 Rust 규칙을 사용합니다. 미입력 일시, 장소, 법령 번호, 실제 실적 등은 대괄호로 남깁니다. 선택한 기본값과 예시 문구는 검토가 필요합니다. 업무별 입력값은 실행 중에만 보관하며 편집기에서 고친 내용이 입력란으로 동기화되지는 않습니다. 지정된 기입란을 유지해야 하는 원본 기반 서식 317종은 **서식 갤러리**에서 사용하세요.
 
-[교육계획 예시 HWPX](examples/업무별-교육.hwpx) · [Markdown 원고](examples/업무별-교육.md) · [입력 JSON](examples/업무별-교육.json) · [15개 업무별 HWPX, Markdown, JSON 묶음](dist/md2gov-0.5-examples.zip)
+[교육계획 예시 HWPX](examples/업무별-교육.hwpx) · [Markdown 원고](examples/업무별-교육.md) · [입력 JSON](examples/업무별-교육.json) · [예제 모음](examples/)
 
 ### 명령줄로 같은 초안 만들기
 
@@ -84,8 +97,8 @@ md2gov extract 교육초안.hwpx 교육초안-복원.md
 
 ## 바로 사용하기
 
-- macOS Apple Silicon에서는 `dist/문서로 0.9.app`을 실행합니다. 압축본은 `dist/md2gov-0.9-mac-arm64.zip`입니다. 이 Mac에서 로컬 서명했습니다. Apple 공증을 받은 배포판은 아닙니다.
-- Windows x64에서는 `dist/md2gov-0.9-windows-x64.zip`을 모두 풀고 같은 폴더에 있는 `md2gov.exe`를 실행합니다. [WebView2 Runtime](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution)과 [Visual C++ x64 재배포 패키지](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)가 필요합니다. 이 두 시스템 런타임은 ZIP에 포함되지 않습니다. 폐쇄망에서는 기관이 허용한 오프라인 설치본을 준비하세요. Windows는 교차 빌드와 DLL 의존성만 확인했습니다.
+- **macOS Apple Silicon**용 앱을 응용 프로그램 폴더로 옮겨 실행하세요. 이 앱은 로컬 서명만 되어 있으며 Apple 공증을 받지 않았습니다. Intel Mac용 빌드는 제공하지 않습니다.
+- **Windows x64**에서는 압축을 푼 폴더에서 `md2gov.exe`를 실행하세요. [WebView2 Runtime](https://learn.microsoft.com/en-us/microsoft-edge/webview2/concepts/distribution)과 [Visual C++ x64 재배포 패키지](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)가 필요합니다. 이 두 시스템 런타임은 ZIP에 포함되지 않습니다. 폐쇄망에서는 기관이 허용한 오프라인 설치본을 준비하세요. Windows는 교차 빌드와 DLL 의존성만 확인했습니다.
 - 두 패키지는 [rhwp v0.8.6](https://github.com/edwardkim/rhwp/releases/tag/v0.8.6)을 포함합니다. 앱이 실행 파일과 같은 폴더에서 rhwp를 우선 찾고 개발 환경에서는 PATH도 확인합니다.
 
 ### 공고문·보도자료·기관 양식·법정서식
@@ -96,7 +109,7 @@ md2gov extract 교육초안.hwpx 교육초안-복원.md
 2. 원문은 왼쪽에 그대로 남고 오른쪽에는 입력값이 반영된 양식이 표시됩니다. **입력값 검토**에서 자동으로 연결한 항목과 원고의 출처를 확인합니다. **미입력만**을 켜면 빈칸과 검토할 후보만 남습니다. 직접 고친 값은 **양식에 반영**을 누르면 현재 문서의 해당 서식에서 우선합니다. **자동 입력으로 복원**을 누르면 직접 수정한 값이 모두 지워집니다.
 3. **원본 정보**와 미리보기에서 항목의 실제 기입 위치와 쪽 나눔을 확인하세요. **HWPX 저장**으로 새 파일에 저장합니다. 서명, 체크, 자동 대응되지 않은 칸은 한글에서 마무리합니다. 기관의 현재 지정 양식과 당시 로고 및 표어도 확인하세요.
 4. 앱에서 저장한 원본 기반 HWPX를 **한글 → MD**로 다시 열면 내장 원본과 일치하는 문서의 입력값을 복원합니다. 입력란 밖이 달라졌거나 외부 편집기에서 문서 구조를 바꾼 경우 일반 본문으로 추출합니다. 제목 및 항목 순서로 서식 하나가 식별되는 MD는 열 때 자동 선택합니다.
-5. [원본 기반 서식 묶음](dist/md2gov-0.3-originals.zip)을 풀고 `index.html`을 열면 인터넷 없이 미리보기와 HWPX·MD 파일을 찾을 수 있습니다. [보조사업자 선정 공고](examples/선정공고-예시.hwpx), [교원자격증 재교부 신청서](examples/재교부-예시.hwpx), [보도자료](examples/통화결과-예시.hwpx)는 가상 값으로 작성한 예시입니다.
+5. 앱의 **서식 갤러리**에서 원본 기반 양식을 고르고 예시를 확인하세요. [보조사업자 선정 공고](examples/선정공고-예시.hwpx), [교원자격증 재교부 신청서](examples/재교부-예시.hwpx), [보도자료](examples/통화결과-예시.hwpx)는 가상 값으로 작성한 예시입니다.
 
 원고 자체는 상단의 **MD 저장**, 현재 양식의 입력값만 담은 파일은 검토 창의 **입력값 MD 저장**으로 따로 저장합니다. 검토 창에서 수정한 값은 원고에 기록되지 않으며 새 문서를 열거나 종료할 때 초기화됩니다. 서식에 해당하지 않는 문단이나 내부 메모는 왼쪽 원고에만 남습니다.
 
@@ -118,7 +131,7 @@ md2gov convert form-ca6b5598c9b81e11 examples/양식자동입력-원고.md 작�
 1. **서식 갤러리**에서 기관과 서식명을 검색하고 카드를 누르면 오른쪽에 실제 조판한 첫 쪽이 표시됩니다. **이 서식으로 새 문서**를 누르면 기본 원고가 열립니다. **빈칸** 버튼은 원고 속 `[기관명]` 같은 입력 항목을 최대 100개씩 모아 보여줍니다. 입력하지 않은 칸은 남겨 둡니다.
 2. 이미 원고가 있으면 **파일 열기** 또는 붙여넣기로 입력한 뒤 갤러리에서 **내 원고에 적용**을 선택하세요. 현재 본문을 유지하면서 지정한 글꼴 크기, 번호와 제목 구성을 적용합니다. **문단 추천**에서 본문과 표까지 검토한 뒤 누락한 문단을 채울 수 있습니다.
 3. 오른쪽 미리보기에서 쪽과 표를 확인합니다. **HWPX 저장**은 미리보기에 사용한 파일을, **MD 저장**은 원고를 저장합니다. 기존 파일은 덮어쓰지 않으므로 새 이름을 지정하세요. 자동 저장은 없습니다.
-4. [서식 묶음](dist/md2gov-0.2-templates.zip)에는 20종의 MD·HWPX·첫 쪽 PNG와 JSON 규칙이 들어 있습니다. [사업 추진계획](examples/추진계획.hwpx)과 [직원 교육계획](examples/교육계획.hwpx)을 예시로 볼 수 있습니다.
+4. [일반 서식 규칙](catalog/rules.json)에서 20종의 구성을 확인할 수 있습니다. [사업 추진계획](examples/추진계획.hwpx)과 [직원 교육계획](examples/교육계획.hwpx)을 예시로 볼 수 있습니다.
 
 ### 한글 문서를 Markdown으로 가져오기
 
